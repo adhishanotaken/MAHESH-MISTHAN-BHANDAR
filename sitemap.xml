@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Replace YOUR-USERNAME.github.io/REPO with the live site URL. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://YOUR-USERNAME.github.io/REPO/</loc></url>
+  <url><loc>https://YOUR-USERNAME.github.io/REPO/about.html</loc></url>
+  <url><loc>https://YOUR-USERNAME.github.io/REPO/products.html</loc></url>
+  <url><loc>https://YOUR-USERNAME.github.io/REPO/contact.html</loc></url>
+  <url><loc>https://YOUR-USERNAME.github.io/REPO/occasions.html</loc></url>
+</urlset>

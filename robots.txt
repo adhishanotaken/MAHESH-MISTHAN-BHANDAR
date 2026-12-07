@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+# Replace YOUR-USERNAME.github.io/REPO with the live site URL.
+Sitemap: https://YOUR-USERNAME.github.io/REPO/sitemap.xml
